@@ -1,0 +1,10 @@
+^LICENSE$
+^DATA_LICENSE\.md$
+^\.github$
+^\.gitignore$
+^\.ruff_cache$
+^scripts$
+^results$
+^data$
+^.*\.Rcheck$
+^.*\.tar\.gz$

@@ -1,0 +1,31 @@
+"table","rows","column","largest_relative_difference"
+"road sections",82975,"road_class",0
+"road sections",82975,"length_miles",3.9e-09
+"road sections",82975,"vmt_per_day",3.9e-09
+"crashes with a position",3123,"year",0
+"crashes with a position",3123,"x",1.2e-16
+"crashes with a position",3123,"y",0
+"H3 resolution 7",1251,"road_miles",3.6e-13
+"H3 resolution 7",1251,"vmt_per_day",1e-13
+"H3 resolution 7",1251,"vmt_per_road_mile",3.2e-13
+"H3 resolution 7",1251,"freeway_vmt_share",3.9e-14
+"H3 resolution 7",1251,"crashes",0
+"H3 resolution 7",1251,"rate_raw",6.4e-14
+"H3 resolution 7",1251,"credibility",9.9e-14
+"H3 resolution 7",1251,"rate_weighted",5.1e-14
+"H3 resolution 8",6078,"road_miles",1.3e-12
+"H3 resolution 8",6078,"vmt_per_day",9.4e-13
+"H3 resolution 8",6078,"vmt_per_road_mile",1.1e-12
+"H3 resolution 8",6078,"freeway_vmt_share",1.7e-13
+"H3 resolution 8",6078,"crashes",0
+"H3 resolution 8",6078,"rate_raw",9.4e-13
+"H3 resolution 8",6078,"credibility",6.8e-13
+"H3 resolution 8",6078,"rate_weighted",8.1e-13
+"ZIP Code Tabulation Areas",306,"road_miles",7.8e-14
+"ZIP Code Tabulation Areas",306,"vmt_per_day",1.6e-13
+"ZIP Code Tabulation Areas",306,"vmt_per_road_mile",8.6e-14
+"ZIP Code Tabulation Areas",306,"freeway_vmt_share",2.2e-13
+"ZIP Code Tabulation Areas",306,"crashes",0
+"ZIP Code Tabulation Areas",306,"rate_raw",1.6e-13
+"ZIP Code Tabulation Areas",306,"credibility",1.2e-13
+"ZIP Code Tabulation Areas",306,"rate_weighted",7.2e-14

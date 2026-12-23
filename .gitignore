@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.DS_Store
+.env*
+.ruff_cache/
+__pycache__/
+*.Rcheck/
+*.tar.gz
+data/raw/
+data/out/
