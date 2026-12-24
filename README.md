@@ -130,3 +130,5 @@ The code is under the Apache License 2.0. The data is US government data (see [D
 - [TomTom example notebooks for insurance](https://github.com/tomtom-international/tomtom-data-examples/tree/main/use-cases/insurance)
 - [TomTom Traffic Stats documentation](https://docs.tomtom.com/traffic-stats/documentation/product-information/introduction?utm_source=github&utm_medium=referral&utm_content=roadrisk-r)
 - [awesome-traffic-data: where to get traffic, crash and flow data](https://github.com/lovedata1983-hash/awesome-traffic-data)
+- [road-risk-features: traffic exposure per road segment for auto insurance pricing](https://github.com/lovedata1983-hash/road-risk-features)
+- [explainable-territory-rating: territory factors you can explain, from road traffic features](https://github.com/lovedata1983-hash/explainable-territory-rating)
